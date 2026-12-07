@@ -1,0 +1,239 @@
+*{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: #0F1111;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    height: 50px;
+    width: 100px;
+    background-image: url("ama.png");
+    background-size: cover;
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.add-fir{
+    font-size: 0.85rem;
+    color: #CCCCCC;
+    margin-left: 16.8px;
+}
+.add-sec{
+    color: #FFFFFF;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.add-icon{
+     display: flex;
+}
+.nav-search{
+    display: flex;
+    border-radius: 5px;
+    width: 620px;
+    height: 40px;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: pink;
+    
+}
+.nav-search:hover{
+    border: 2px solid rgb(241, 151, 15);
+}
+.search-icon{
+    display: flex;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: rgb(241, 151, 15);
+    justify-content: center;
+    height: 100%;
+    width: 5%;
+    align-items: center;
+}
+.search-input{
+    width:99%;
+    height: 100%;
+    font-size: 1rem;
+
+    border: none;
+   
+}
+.search-select{
+    width: 45px;
+    height: 100%;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #f3f3f3;
+    border: none;
+    text-align: center;
+
+}
+.hello{
+    font-size: 0.85rem;
+    
+}
+.nav-accounts{
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    align-items: center;
+}
+.drop-icon{
+    height: 8px;
+    width: 4px;
+}
+.nav-cart {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    font-weight: 700;
+}
+
+.nav-cart i {
+    font-size: 30px;
+}
+.panel{
+    color: white;
+    display: flex;
+    height: 40px;
+    background-color: #222f3d;
+    justify-content: space-evenly;
+    align-items: center;
+   
+}
+.panel-ops p{
+   display: inline;
+   margin-left: 20px;
+}
+.panel-ops{
+    width: 70%;
+    font-size: 0.85rem;
+}
+.bold{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.hero-section{
+    height: 320px;
+    width: 100%;
+    background-image: url("hero_image.png");
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background-size: contain;
+   
+}
+.hero-msg{
+    height: 40px;
+    width: 80%;
+    box-sizing: content-box;
+    display: flex;
+    justify-content: center;
+    background-color: white; 
+    align-items: center;
+    margin-bottom: 25px;
+   
+}
+a{
+    text-decoration: none;
+}
+/* Shop section */
+.shop-section{
+    display: flex;
+    background-color: #e2e7e6;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.box{
+   
+      display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;  
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    margin-top: 15px;
+}
+
+.inner1{
+   
+    height: 75%;
+    background-image: url("health_img.jpg");
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-size: cover;
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+
+}
+.inner2{
+   
+    height: 75%;
+    background-image: url("ele.jpg");
+     margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-size: cover;
+    padding: 20px 0px 15px;
+
+}
+.inner3{
+    height: 75%;
+    background-image:url("furniture_img.jpg");
+     margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-size: cover;
+    padding: 20px 0px 15px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+}
+a{
+    margin-left: 10px;
+    
+}
+footer{
+    margin-top: 15px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot-panel2{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #222f3d;
+    text-align: left;
+}
+ul{
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: #dddddd;
+}
+ul a{
+    color: #dddddd;
+    margin-top: 10px;
+    display: block;
+}
